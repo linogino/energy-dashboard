@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": [
     {
       "title": "土木・建設 - 化学工業日報 電子版",
@@ -32,13 +32,6 @@
     {
       "title": "１０月ナフサ輸入、中東産拡大 - 化学工業日報 電子版",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwTi00Y2w1XzF4VnE1UE5XUHNCLXd2Uzl3OWFYbDhGZ1lJZEpSbUpUaG1mNHdhMnBmMFFpUUViWHVnaDI1OTBGSWNLZTBFekFRY0E0?oc=5",
-      "source": "化学工業日報 電子版",
-      "pubDate": "2026-11-29",
-      "category": "naphtha"
-    },
-    {
-      "title": "ミスミ、プリント基板のネット通販開始 - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXNnVqSDBpV3ZELVF0dGtFLXdiVmRNR1B1cFAxNUcxYnBRRWZxQzNtbDJyT0w2V3VnVnFCSXlvUjhJOV84eTZRd0ZPdzEzcmpyY2Yw?oc=5",
       "source": "化学工業日報 電子版",
       "pubDate": "2026-11-29",
       "category": "naphtha"
@@ -86,10 +79,10 @@
       "category": "naphtha"
     },
     {
-      "title": "10月エチレン稼働71%、51カ月連続90%割れ 物価高で買い控え",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WcnRwWEFtbkU4Uks0MEJwbW5FU3pzcWIxWFVoeXBZMmNfNzJNNHpkc0ZoQWpvYmU1YmtHcmVfVEJxSVZmRGRwZGhNeUd6Zm00V2ppN1BNTXY?oc=5",
-      "source": "日刊工業新聞",
-      "pubDate": "2026-11-20",
+      "title": "水際競争力維持へエチレンＳ＆Ｂを - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5OEtST09YdGNOWU9HellGSEMzZzZPUGNhS29yUElla0RJZENLWThPVHV2WkNPRFlGdEg3N0FkU09mMVpIaUkxZ05oZWVTOWdHNUVv?oc=5",
+      "source": "化学工業日報 電子版",
+      "pubDate": "2026-11-19",
       "category": "ethylene"
     },
     {
@@ -107,10 +100,10 @@
       "category": "naphtha"
     },
     {
-      "title": "水際競争力維持へエチレンＳ＆Ｂを - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5OEtST09YdGNOWU9HellGSEMzZzZPUGNhS29yUElla0RJZENLWThPVHV2WkNPRFlGdEg3N0FkU09mMVpIaUkxZ05oZWVTOWdHNUVv?oc=5",
-      "source": "化学工業日報 電子版",
-      "pubDate": "2026-11-18",
+      "title": "ハイケム、中国でエチレングリコール合成触媒53％増産 南通工場に新棟",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55UlozSnY1LVQzdlVSWHNSNWI4VVlDR3lad1hZa05HN3hvNjhvZ2ZFdXRuTmFzYUVOZUxJZnh3dWlfZlFEX1ZaTnBaQ3FLbzlqNjZQdlZVUjA?oc=5",
+      "source": "日刊工業新聞",
+      "pubDate": "2026-11-19",
       "category": "ethylene"
     },
     {
@@ -126,6 +119,13 @@
       "source": "日経ビジネス電子版",
       "pubDate": "2026-11-18",
       "category": "naphtha"
+    },
+    {
+      "title": "３Ｍ、衛星太陽電池向け高機能フィルムを年内投入 - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FZWhYbVVfbEphOExLLVIwYjBHbzF3b1BrRmRfZm9OSUo5WjQyc1lDOWNnb3dRMXdpUjJtXzRVcFhYS0NsVElqSEU0ejdvYUpYZ25Z?oc=5",
+      "source": "化学工業日報 電子版",
+      "pubDate": "2026-11-17",
+      "category": "packaging"
     },
     {
       "title": "衛星化学、江蘇でプロピレン増産 ４９６０億円投資 - 化学工業日報 電子版",
@@ -275,8 +275,8 @@
       "category": "naphtha"
     },
     {
-      "title": "エチレン・プロピレン、アジア市況堅調推移 - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BeWFsaUI5SmQ1U1paNmE1Q1ozT2FTZ244S0NlNVktYmFoTTdiak41WUw3QTVJank2dVJUdTE0SU5nM2RFdlVWb1RyaTZtVTEyazM4?oc=5",
+      "title": "クラサスケミカル、誘導品を軸に他社連携探る クラッカー維持強化も - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oYk1DQ3NhN0dTYTRrTWtnOUlabEZ0bmhXVTh2WEhRRzRoVXNyWFlkU3NTRHRlUXJWd3RJQkVuQ0pFN2lyaFpQMHNZelJfekJLLTA4?oc=5",
       "source": "化学工業日報 電子版",
       "pubDate": "2026-10-01",
       "category": "ethylene"
