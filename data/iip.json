@@ -1,20 +1,19 @@
 {
-  "data_date": "2026年9月",
-  "generated_at": "2026-12-13T10:37:17",
+  "data_date": "2026年10月",
+  "generated_at": "2026-12-14T11:21:00",
   "source_url": "https://www.meti.go.jp/statistics/tyo/iip/xls/b2020_gom1j.xlsx",
   "is_demo": false,
   "industries": [
     {
       "name": "発泡プラスチック製品",
       "group": "プラスチック製品",
-      "production": 87.3,
-      "inventory": 103.7,
-      "buffer_months": 1.19,
+      "production": 94.3,
+      "inventory": 104.3,
+      "buffer_months": 1.11,
       "color": "yellow",
-      "prod_yoy": -8.7,
-      "inv_yoy": 3.1,
+      "prod_yoy": -6.7,
+      "inv_yoy": 5.2,
       "chart_labels": [
-        "2025年10月",
         "2025年11月",
         "2025年12月",
         "2026年1月",
@@ -25,10 +24,10 @@
         "2026年6月",
         "2026年7月",
         "2026年8月",
-        "2026年9月"
+        "2026年9月",
+        "2026年10月"
       ],
       "chart_inv": [
-        99.1,
         102.5,
         98.3,
         98.8,
@@ -39,10 +38,10 @@
         96.9,
         99.2,
         100.4,
-        103.7
+        103.7,
+        104.3
       ],
       "chart_prod": [
-        101.1,
         98.3,
         92.8,
         87.3,
@@ -53,7 +52,8 @@
         97.3,
         97.4,
         78.7,
-        87.3
+        87.3,
+        94.3
       ]
     }
   ]

@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
+    {
+      "title": "再生プラ循環､産廃事業者も履歴共有 NECがデータ基盤",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13cE55eUxhamFPUXB1S0YwOWI0MnU3NzJzcS1wMC1aUTk3cVhiQjhObmtEaHBVUGxIS3Fscld0eTFhZXVyWmY1c1ZWWkMtcXlEX0NITURyVWdVLUhfTEhMYmZjWmdSWlhQWU4yWTBURGtvbXUxNUpj?oc=5",
+      "source": "日本経済新聞",
+      "pubDate": "2026-12-13",
+      "category": "aluminum"
+    },
     {
       "title": "三協アルミ、中低層新築用アルミ樹脂複合サッシ発売 - 化学工業日報 電子版",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52NEZmWmt2ZTBrQzlpeXVybF93aURJN0t0aHQ3TTRHTGFIcnJzVUVGdGpzdlJ1Yk1JRHFHNURHaHRGdGhnUXRMalg3TE9lTnYySmRn?oc=5",
@@ -44,13 +51,6 @@
       "category": "aluminum"
     },
     {
-      "title": "土木・建設 - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLWR1NTRJaEh0NGQ0SnFoT21RVTRsSWVsQ002QzVVcW1DZGdTUFY2MzhHV2RMR2ZQZUhpWmxWcnl3SE9JLW13Znk2eEJGeC1ZOG1GalZzUEhCQjBiM0tvYTBabEl3aWhfVDZPeUNhOTFNWDVwTDZLT0NXWU5RcjZ4Tg?oc=5",
-      "source": "化学工業日報 電子版",
-      "pubDate": "2026-12-04",
-      "category": "naphtha"
-    },
-    {
       "title": "マナック、福山で受託合成増強 乾燥能力や充填・包装など - 化学工業日報 電子版",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3TWxzT2lMTkZOSEFuVXBzQ01JcXhYN0pkNTN1UTczcGYzOEdHQU82ZVJlX1FOZG9OMExSaU5RWnA5cm9OSUZGTjl3aWx3V3ItNWZZ?oc=5",
       "source": "化学工業日報 電子版",
@@ -60,13 +60,6 @@
     {
       "title": "国内石化、事業環境険しく ナフサ価格下落で評価益剥落も - 化学工業日報 電子版",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qOGM0SXlvN3dCbFB0akpoR3BodXFmQzU5ckJNS1lsdXA5X2dLMXRoaXlib0k1d3VmclNUQVJsakRaNnhLcG5xNjg5NWktZWRDT0tB?oc=5",
-      "source": "化学工業日報 電子版",
-      "pubDate": "2026-11-30",
-      "category": "naphtha"
-    },
-    {
-      "title": "主要化学品相場 - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZYnBCX1FTUTdlYjZ5UUxHRWM0Tmt1dHlKek8xOTFMdVg0OXFoREs5V29tV0NCRlNNMTVzc09oNDB3Q0xjMG5KNFpUb19UNThGbjhj?oc=5",
       "source": "化学工業日報 電子版",
       "pubDate": "2026-11-30",
       "category": "naphtha"
@@ -97,6 +90,13 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aU2RkQVZDNzFqZFFhaXVNS0hOVHJoXzh3TFdJbXBaM25YblgwQnA1aGd1bkNSQlBYcFh6TWQ0VF9sNFFzbVlYSnU1S0RLVTVRTmhXSGdjYy1ka3lBaWdSSnBNTW1MNTlOWF9zQg?oc=5",
       "source": "日本経済新聞",
       "pubDate": "2026-11-29",
+      "category": "ethylene"
+    },
+    {
+      "title": "ナフサ急落でポリオレフィン値上げ難航 - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yUnZHQW04d0Jab0FURFpTQXRTZ3JuZ0EwRFdBZlFkWlRYR3g2VlBCZjBiZFRiellLX3FHcEpqZlZfZmc5Uld6bWh6WU5EaVF2MERv?oc=5",
+      "source": "化学工業日報 電子版",
+      "pubDate": "2026-11-27",
       "category": "naphtha"
     },
     {
@@ -212,6 +212,13 @@
       "category": "naphtha"
     },
     {
+      "title": "樹脂窓リサイクル検討委員会、北海道でＷＧ発足 - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oM0tSeHJWVDhHQzZtdXVmLXR4T081Vmhlb1U2dExoc18zQWk0WlUtc05oazhLeldMUEt4eXRyYVpYYlRVQzkxZy1DeThFeGQ1MWY4?oc=5",
+      "source": "化学工業日報 電子版",
+      "pubDate": "2026-11-05",
+      "category": "packaging"
+    },
+    {
       "title": "国産ナフサ反騰、２四半期ぶり１０万円台へ - 化学工業日報 電子版",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wTk41cWJOcnlTVjZXU3NoRkdfdDNaNFh1SVJ0a3Y4RTVvZGs5UldaTlR6OHoyUjhTc2FhWFlxcU5JS1N2dC1IWmxUUVZnTVJ0Zkww?oc=5",
       "source": "化学工業日報 電子版",
@@ -224,13 +231,6 @@
       "source": "化学工業日報 電子版",
       "pubDate": "2026-10-30",
       "category": "ethylene"
-    },
-    {
-      "title": "JA全農が化学肥料値上げ 国産尿素は2割高、中東発コスト高が波及",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5X3JkSzdkUHJ6SVFKYUxzNF85X1BsLUlOeWdLUFgxRE9uVUtaTkhYM3pveUN2UWR2VUh6Q2xCd25iNWhrMmtlUnI2V2JVcUFKRTNLeHFNdHhQWWtqRF9aVEFIZnNCdmNtSTZHRA?oc=5",
-      "source": "日本経済新聞",
-      "pubDate": "2026-10-30",
-      "category": "urea"
     },
     {
       "title": "9月のエチレン製造プラント稼働率70％、50カ月連続90％割れ 定期修繕で生産減",
@@ -254,13 +254,6 @@
       "category": "ethylene"
     },
     {
-      "title": "国内肥料15%高、「ウクライナ危機以来の高値」 27年産コメに影響",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKY2N3cDJaeDJlYkU1TDFoelFtYzVPN09BWHdaaGozeXc4ZlczNFFuNVk5TWN1Y2FzUERUOVBOSlFYM3p5cV9DWm9EZlFOQ2oyZUpoMFhNNV94VWZxY3BZbzNwVlZLb2hwRkxyag?oc=5",
-      "source": "日本経済新聞",
-      "pubDate": "2026-10-28",
-      "category": "urea"
-    },
-    {
       "title": "三菱ガス化、水島でメタノール製造 製鉄副生ガス活用",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53eGYwNE1vZkVEZUpwY3JyZmoySWdHR2ZaVm5TQ3ZRU2ZvaG1yNVJzNTBiajd4M3VUeThjZWg5bUJJX1B3TzNReXgyV05aTFBUNHRQeERfVU4?oc=5",
       "source": "日刊工業新聞",
@@ -268,18 +261,25 @@
       "category": "propylene"
     },
     {
-      "title": "｢ウコンの力｣アルミ缶、薄肉に限界 3社連携で排出5割減",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ld3JqSXBMTV80dEE3NXc4QW4tX0lXVlhRT2N0RllZMEVEeHk1SXBuYUJxbEFLZUlXZ1pGMGZyQXRuUGlOZXZkR1RobEZYY2xHRmt0WnByd1haZjJQZUhfUWFfYWpoZDRMRGZHeGI5c0FycXFzRjRB?oc=5",
-      "source": "日本経済新聞",
-      "pubDate": "2026-10-27",
-      "category": "aluminum"
+      "title": "８月の国内企業物価指数、エチレン０・８ポイント増 - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOOG5QWFN3aU5XYm1UUFVmdXYzRFBIQURoOEdyUnk1dkNWQmlvN1JnX3RlSGJvSTBQeWNCR0RTbTFnRXhBVWhoSkY2NzNTb1AyT1VR?oc=5",
+      "source": "化学工業日報 電子版",
+      "pubDate": "2026-10-15",
+      "category": "ethylene"
     },
     {
-      "title": "北米特集 三菱ケミカルアメリカ、「守り」から「攻め」の段階へ - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rTVpqSW43QkJtcURDRFZGZlYtanJrR2d6VGNFOWthLXU1cmQzSGxsUldXMG9GLVl4ZGt0NjFrUzlhYXpyVDhUUVF5Tl9EbFlqYk00?oc=5",
-      "source": "化学工業日報 電子版",
-      "pubDate": "2026-10-26",
-      "category": "aluminum"
+      "title": "ナフサ、5カ月ぶり1000ドル超す 運賃高騰で石化製品に再び上昇圧力",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00SUtZS1R3V0FfNWJxR1N5STZ2X0pZdFZXYjhDODBiaXk2MDFQN3IwM0NmeGpxTGZsVmNkeTRoZU1oOEZWN2VxYmxOdERnemVrSXFWcFY0dVZXUEx1M2NMSkg5dEd3M1lQZjNsbw?oc=5",
+      "source": "日本経済新聞",
+      "pubDate": "2026-10-15",
+      "category": "naphtha"
+    },
+    {
+      "title": "クラサス大分コンビナート「アジア最強めざす」、ナフサからエチレン",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PRnJPZGtYZTJRV0FmbGFYb1FOOWxQUW5CenpYR2FxUGhvZFpNTWR3OFU5aGRlQnl1cGxCVEJhTVlEQ0tYRzhKMjdyVXcxNl93X2xzOVltYXJxNno5NFJhS05XM2FvQ0FnT0Jnaw?oc=5",
+      "source": "日本経済新聞",
+      "pubDate": "2026-10-15",
+      "category": "naphtha"
     }
   ]
 }
