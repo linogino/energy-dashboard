@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
     {
       "title": "石油化学のコスト転嫁「商慣習超え」の急騰 中東発でインフレ加速",
@@ -28,6 +28,13 @@
       "source": "化学工業日報 電子版",
       "pubDate": "2026-12-14",
       "category": "naphtha"
+    },
+    {
+      "title": "１０月の国内企業物価指数、エチレン１７ポイント増 - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84WEt0SUFCRGtIZ2JzVHNFLXVHQjNCVXFrTWlPU1BTRjlOdXEySFVtS2Q3NkU1R3ZLS09jUnFlcmFMRGZWYUlPWElNcWpLQ291VVkw?oc=5",
+      "source": "化学工業日報 電子版",
+      "pubDate": "2026-12-14",
+      "category": "ethylene"
     },
     {
       "title": "再生プラ循環､産廃事業者も履歴共有 NECがデータ基盤",
@@ -79,18 +86,18 @@
       "category": "aluminum"
     },
     {
-      "title": "三井化など5者、ナフサ分解炉でアンモニア100%専焼",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mcUM4aDNBLXJSODR0bGNVbVJ3alY2aEl4X2x3d1phWUNIYnlwUEFEbHBtejlYanFxeFdrbWVuVzQxZE96NVlsdzNvTXh5QXlIT0ZtandKeTc?oc=5",
-      "source": "日刊工業新聞",
-      "pubDate": "2026-12-07",
-      "category": "naphtha"
-    },
-    {
       "title": "１０月の主要石化製品輸入、エチレン大幅減 - 化学工業日報 電子版",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aSEd5TUI1UkZLdGJGZzFLWDdfTV8yZEhUaWRWX21TVklyelFpU0lBXzM3RDIwMVVTd1ZzWDROVnl2MkExVG4zZmtMUVlUYloyWXlN?oc=5",
       "source": "化学工業日報 電子版",
       "pubDate": "2026-12-02",
       "category": "ethylene"
+    },
+    {
+      "title": "日触テクノファイン、樹脂改質・架橋剤を開発 - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0TFI5XzZLZUMtWHFJUzM3aDZhZ053VGNtd1dja3g3UFdkdXg4S0w0SzFXaUU3UE5nblNFUU5LN29kcW54bUxDWXpjZ1FGUXF2cldN?oc=5",
+      "source": "化学工業日報 電子版",
+      "pubDate": "2026-12-02",
+      "category": "packaging"
     },
     {
       "title": "価格修正ダイジェスト（１１月２４～２７日） - 化学工業日報 電子版",
@@ -142,13 +149,6 @@
       "category": "naphtha"
     },
     {
-      "title": "ナフサ急落でポリオレフィン値上げ難航 - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yUnZHQW04d0Jab0FURFpTQXRTZ3JuZ0EwRFdBZlFkWlRYR3g2VlBCZjBiZFRiellLX3FHcEpqZlZfZmc5Uld6bWh6WU5EaVF2MERv?oc=5",
-      "source": "化学工業日報 電子版",
-      "pubDate": "2026-11-27",
-      "category": "naphtha"
-    },
-    {
       "title": "トクヤマ系、パワーモジュール用窒化アルミ白板増強 - 化学工業日報 電子版",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HcXNoclhibFZyOGh4eGtCam1pSmpzSGR1VDYwWkE4SC1sUFo3QmY2ZDdINUFNeU4xNWF0dDFmZU1XTUFfM2RDbmN2Zkd6c0xGVnRz?oc=5",
       "source": "化学工業日報 電子版",
@@ -156,11 +156,18 @@
       "category": "aluminum"
     },
     {
-      "title": "新日本理化、ＰＩワニス用途開拓 自動車部品など - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VVE1URW9abXpFTzI5VW92VWtvbFJRQmd6Si1neTNaeDQyaEhJMEhjYURnekNvWExhVXRtNklsWFBERWlSRk9VT1VTdWdNVXNfOURr?oc=5",
+      "title": "９月の化学品統計、エチレン生産１３・７％減 - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuZHVMbHRmNHNpYy1NLU5KRU1XclpaLVRaWVdPUGJCdl9ZLUYtUTlQOTcwbGIzWmtzckMwWkVNQmJPeTF5aHlCNTdNUDZpeVFQMnk0?oc=5",
       "source": "化学工業日報 電子版",
-      "pubDate": "2026-11-25",
-      "category": "aluminum"
+      "pubDate": "2026-11-24",
+      "category": "ethylene"
+    },
+    {
+      "title": "石化協・筑本会長が会見 ナフサ安定も需要減退 - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WRFRyTEFRYlhWUTg4ZlhQLWVjT1B0Y0JsdkJLQW9EcTB4dk1oTEFXVmxrelVDUkFBeWs2UUM2M0JkQzh3WmtvTlpsMDd3cHI3dzhV?oc=5",
+      "source": "化学工業日報 電子版",
+      "pubDate": "2026-11-20",
+      "category": "naphtha"
     },
     {
       "title": "水際競争力維持へエチレンＳ＆Ｂを - 化学工業日報 電子版",
@@ -230,7 +237,7 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SUU9JRDBuVFV5U0ZXZ1luV0F1TmpFckFUMkVhVTN1UEpqdVlfWkY1MVRpelFCcVJtTHo1VUp5aVU5QXZfR3Z1enFNWEdPaTRFVG44?oc=5",
       "source": "化学工業日報 電子版",
       "pubDate": "2026-11-05",
-      "category": "naphtha"
+      "category": "ethylene"
     },
     {
       "title": "国産ナフサ反騰、２四半期ぶり１０万円台へ - 化学工業日報 電子版",
@@ -273,13 +280,6 @@
       "source": "日本経済新聞",
       "pubDate": "2026-10-29",
       "category": "aluminum"
-    },
-    {
-      "title": "９月の国内エチレン生産、稼働率70％ 50カ月連続90％割れ",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yby1VcUZaTzB0Z2dYRmw2dzIyNExTX1NvTDl1NkZzN3pVVWlKRkIwUzV5eEpGVHNGUGlaaEtCdDg1bGJLR3NuNF9td0JiVWgxMFI1QmM4Ukg?oc=5",
-      "source": "日刊工業新聞",
-      "pubDate": "2026-10-29",
-      "category": "ethylene"
     }
   ]
 }
