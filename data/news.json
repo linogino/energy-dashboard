@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "title": "カーボンプラシング - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRUlmMUtMQ2xEa0x6a2gzQmlNSzJzd0trRWtIQjY2YWhhQ2Znbm9tckpkV1lUWmF4Yjktc3VMZm04M194VzI0R3E4c0g3cWxmLTk0T2NJZGVRRnNjSFY3ZDRCenZXMXJLWEFOQWtoY0pHU2Nadll4RWdGeWI2ZlNfeTZnOVJsVUp2VEZ3bVUxeDRDd2tTTXgzTEJVNUo4UHhsSVpzcGt1N1dEOFBBalF2RQ?oc=5",
+      "source": "化学工業日報 電子版",
+      "pubDate": "2026-12-27",
+      "category": "ethylene"
+    },
     {
       "title": "絶好調「塩分チャージタブレッツ」にまさかの死角 定番からの脱却戦略 （2ページ目） - 日経クロストレンド",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3aDczY3VGMjM3NTRjd0toYnFDMno3V01VSktZRVRXUFN3bS1yWFdZNTRwVE05UThQNkg3a2JxSkFnWHJOSnFFMWdYUVM5QTZiZGNDVHpJczl6dUlKMzk1UTB4bHRrMHdhQlZYcTRJQkotZnpD?oc=5",
       "source": "日経クロストレンド",
-      "pubDate": "2026-12-25",
+      "pubDate": "2026-12-27",
       "category": "aluminum"
     },
     {
@@ -13,7 +20,7 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93bVZvYUJocVQySUJIaWdpZGtZZjNqdHFRaDBzS082WWk0djBXVmxsa0o0V1NxYVVmOENFRUpicmJaUzNhckVZUjYzSUN2WUNPSWlv?oc=5",
       "source": "化学工業日報 電子版",
       "pubDate": "2026-12-24",
-      "category": "ethylene"
+      "category": "naphtha"
     },
     {
       "title": "鉄鉱石、国際市況の上値重く - 化学工業日報 電子版",
@@ -23,24 +30,10 @@
       "category": "ethylene"
     },
     {
-      "title": "豊田通商、タイで再生アルミ参入 中国大手と提携 - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LdmJ4bm9BTHhQX0YyTmdUTzJpWHNSOHRpNThPcFFtQ19WYjFIcGxxMEZKZ01DcFdUVGtyYl9DU2h4X2hnS0c4RGZPa0p5MUdSVDZR?oc=5",
-      "source": "化学工業日報 電子版",
-      "pubDate": "2026-12-22",
-      "category": "aluminum"
-    },
-    {
       "title": "ナフサ危機が加速させる石油化学再編 構造転換へJSR争奪戦が過熱",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CQU85ZUlfN2RFSnhVM2FKdk1EU2Y1QWl4UUgzeDVxeE05TzJLcEFGMmRkNzBzdXpoTWhlY3l4eW9yNTV1dFVGYi1EVmo1MHFrMl9zYTk3TW1QUUlGY3FIWXVZTS1xa1BEWEZ0UA?oc=5",
       "source": "日本経済新聞",
       "pubDate": "2026-12-22",
-      "category": "naphtha"
-    },
-    {
-      "title": "主要化学品相場 - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUQ29nWGxhS2hkRGRoQndRMG12b244YU9vaGd4OFpLWG5GM196ZjBNeGM5SXZZSUxQWERYZkRrc2djOVRucEQ1WXN1bl8waXJhM05Z?oc=5",
-      "source": "化学工業日報 電子版",
-      "pubDate": "2026-12-21",
       "category": "naphtha"
     },
     {
@@ -49,13 +42,6 @@
       "source": "化学工業日報 電子版",
       "pubDate": "2026-12-21",
       "category": "ethylene"
-    },
-    {
-      "title": "創立９０周年記念特集 第３部 ＫＨネオケム、高純度溶剤 - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wRWJTaF81QmNNb1dwSV9OOWRld3BMMldLUDkzOHVUYUxOd1pIZy1maW4yRklhM1UzQVpQRjdRTVppS1l3TnNhWWxCRXgyeGdqMmdv?oc=5",
-      "source": "化学工業日報 電子版",
-      "pubDate": "2026-12-21",
-      "category": "propylene"
     },
     {
       "title": "ＴＯＰＰＡＮの透過加飾フィルム、デザイン賞で金賞 - 化学工業日報 電子版",
@@ -79,13 +65,6 @@
       "category": "aluminum"
     },
     {
-      "title": "１１月エチレン生産１２％減 ４樹脂も１割以上減少 - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93NERmMWRDeWhsTmhyOGZZWWhWUEVlR3NKNTd1Q1Ntdm5acDQ5elVsQnRlamg0dnpsZy1rWF9EVURIcWtNWEFmZFRJUEcxV3JZY0d3?oc=5",
-      "source": "化学工業日報 電子版",
-      "pubDate": "2026-12-17",
-      "category": "ethylene"
-    },
-    {
       "title": "石油化学のコスト転嫁「商慣習超え」の急騰 中東発でインフレ加速",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LS3JkS1BFdnJzQ3BtSmVVRVBfWlJqcE9nMGtQdDdoVkdleV9BblN6R2lGa19TeWRqd3kxcDlreTZEMENXZTk3b1A2Y0ZHekM0dC02cDRpVy1pdndOb1lGSTZ5YjRVcUZ1Y05MQQ?oc=5",
       "source": "日本経済新聞",
@@ -97,13 +76,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16bkc4V3h5QUlWVnN1MnZSMlBiV2Q0OGRpNlBFWDlNNmg3QnQ5VzFPM3Bfcmpqa09RTzZVZ0RrbEZ6enNBQVYxTkhndnpRdF83b2ZxRG5yYjNtbFJuUnlidHRXTm01dVE?oc=5",
       "source": "日経ビジネス電子版",
       "pubDate": "2026-12-10",
-      "category": "naphtha"
-    },
-    {
-      "title": "三井化など、ナフサ分解炉でアンモニア専焼１００％ - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50LUt2MXR3Y1hVM3F5ZmdyMFlNUnNEYkRZMk5NWklFWmdBVVY4YUc2WmRHeUI2UnV2VW05a1VVRUczbVdfNXN4X0U1WkpsdUFaY1ZB?oc=5",
-      "source": "化学工業日報 電子版",
-      "pubDate": "2026-12-08",
       "category": "naphtha"
     },
     {
@@ -175,6 +147,20 @@
       "source": "化学工業日報 電子版",
       "pubDate": "2026-11-30",
       "category": "naphtha"
+    },
+    {
+      "title": "１０月ナフサ輸入、中東産拡大 - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwTi00Y2w1XzF4VnE1UE5XUHNCLXd2Uzl3OWFYbDhGZ1lJZEpSbUpUaG1mNHdhMnBmMFFpUUViWHVnaDI1OTBGSWNLZTBFekFRY0E0?oc=5",
+      "source": "化学工業日報 電子版",
+      "pubDate": "2026-11-30",
+      "category": "naphtha"
+    },
+    {
+      "title": "１０月の主要化学製品輸出、エチレン９・４％減 - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmSnN0NDI5dm4tMVFOM3NmcTJkT2NsVmxCcnBvcGVZMTRSajJ6MHB2VTh1M2RraTBqUTdJb1JrVngyWGpZUzBhMU81NlUwNXZOckIw?oc=5",
+      "source": "化学工業日報 電子版",
+      "pubDate": "2026-11-30",
+      "category": "ethylene"
     },
     {
       "title": "冷食包装フィルム再生プロ、日清製粉ウェルナが参画 - 化学工業日報 電子版",
@@ -280,6 +266,20 @@
       "source": "化学工業日報 電子版",
       "pubDate": "2026-11-17",
       "category": "packaging"
+    },
+    {
+      "title": "衛星化学、江蘇でプロピレン増産 ４９６０億円投資 - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10NGg1NTdxb1RyMWJxaTZnVS1NRU1pNnYzQW13eXpqS29wb3dxTVBsRW1UMkZIUEdZc0JFRlQzSE5EbFZJcVRGcWtLb1V2bGJzUUVV?oc=5",
+      "source": "化学工業日報 電子版",
+      "pubDate": "2026-11-16",
+      "category": "propylene"
+    },
+    {
+      "title": "カネカ、塩ビを２段階で値上げ - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfSTVPZktsVVhiOUhxdWU2dDJnRzZabWowdzZsV1dtVTFFTlgtRmktQm9fSTRKU1VsTmhCQld6NU1IZExwY0tKZXVZc0o3eklnRkZz?oc=5",
+      "source": "化学工業日報 電子版",
+      "pubDate": "2026-11-13",
+      "category": "naphtha"
     }
   ]
 }
