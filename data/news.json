@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
     {
       "title": "カーボンプラシング - 化学工業日報 電子版",
@@ -16,24 +16,38 @@
       "category": "aluminum"
     },
     {
+      "title": "三協立山の27年5月期、最終黒字25億円に アルミ地金価格下振れで",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12Tl9CR29mQzZrMTBrZExza2FQeGM3TjFCeFJJdnkxSU0taVZLOW1OX01udWd5VXJ0bVBtb1R4aG9pbVg3N0swZUlveU81MVdxa2JWVHBJdlBnQjZCbG9SYV9zSTc3R0lIbDJ1YQ?oc=5",
+      "source": "日本経済新聞",
+      "pubDate": "2026-12-25",
+      "category": "aluminum"
+    },
+    {
       "title": "エチレン稼働、来年も７割 能力削減も内需・海外品重荷 - 化学工業日報 電子版",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93bVZvYUJocVQySUJIaWdpZGtZZjNqdHFRaDBzS082WWk0djBXVmxsa0o0V1NxYVVmOENFRUpicmJaUzNhckVZUjYzSUN2WUNPSWlv?oc=5",
       "source": "化学工業日報 電子版",
       "pubDate": "2026-12-24",
-      "category": "naphtha"
+      "category": "ethylene"
     },
     {
-      "title": "鉄鉱石、国際市況の上値重く - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fRWQ5OXA0YmJfVkhpQ296NFhnWDVFd0tBOGlQajVfd3NhSVppMmVFeGlkSkZDUUNvRW1YVHFVdTNsVHlDXzdUNERDMFV5N2Y3R2Rr?oc=5",
+      "title": "豊田通商、タイで再生アルミ参入 中国大手と提携 - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LdmJ4bm9BTHhQX0YyTmdUTzJpWHNSOHRpNThPcFFtQ19WYjFIcGxxMEZKZ01DcFdUVGtyYl9DU2h4X2hnS0c4RGZPa0p5MUdSVDZR?oc=5",
       "source": "化学工業日報 電子版",
-      "pubDate": "2026-12-23",
-      "category": "ethylene"
+      "pubDate": "2026-12-22",
+      "category": "aluminum"
     },
     {
       "title": "ナフサ危機が加速させる石油化学再編 構造転換へJSR争奪戦が過熱",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CQU85ZUlfN2RFSnhVM2FKdk1EU2Y1QWl4UUgzeDVxeE05TzJLcEFGMmRkNzBzdXpoTWhlY3l4eW9yNTV1dFVGYi1EVmo1MHFrMl9zYTk3TW1QUUlGY3FIWXVZTS1xa1BEWEZ0UA?oc=5",
       "source": "日本経済新聞",
       "pubDate": "2026-12-22",
+      "category": "naphtha"
+    },
+    {
+      "title": "主要化学品相場 - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUQ29nWGxhS2hkRGRoQndRMG12b244YU9vaGd4OFpLWG5GM196ZjBNeGM5SXZZSUxQWERYZkRrc2djOVRucEQ1WXN1bl8waXJhM05Z?oc=5",
+      "source": "化学工業日報 電子版",
+      "pubDate": "2026-12-21",
       "category": "naphtha"
     },
     {
@@ -51,25 +65,18 @@
       "category": "packaging"
     },
     {
-      "title": "創立９０周年記念特集 第３部 ａｒｔｉｅｎｃｅ、パッケージリサイクルソリューション - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oMEFWRVhuNlVKenozellXVFNxVnRZOGcxMGdvdGV2VlNqZ0pmdGlJQ0tFTUZkMVRvVGpwMkh5dWxyQzl3N2ZtaWpvZngxdTBPZDlJ?oc=5",
-      "source": "化学工業日報 電子版",
-      "pubDate": "2026-12-20",
-      "category": "packaging"
-    },
-    {
-      "title": "LIXIL、トヨタ「レクサス」EVに低炭素アルミ材を供給",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOZHdMaFhzOHRTdTFWUHJNSm5la094XzY4YTdCaHl1NVRUTFE3N2ZGS2Y5RVZNZFE3MlAwejVaZ1lOMFVEekVzVXczOVNhd092TWVTNG4wMlhZVHA1LVV0NW03X05DaHdzYWc3YzJwTzFORkh1RnZJ?oc=5",
-      "source": "日本経済新聞",
-      "pubDate": "2026-12-20",
-      "category": "aluminum"
-    },
-    {
       "title": "石油化学のコスト転嫁「商慣習超え」の急騰 中東発でインフレ加速",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LS3JkS1BFdnJzQ3BtSmVVRVBfWlJqcE9nMGtQdDdoVkdleV9BblN6R2lGa19TeWRqd3kxcDlreTZEMENXZTk3b1A2Y0ZHekM0dC02cDRpVy1pdndOb1lGSTZ5YjRVcUZ1Y05MQQ?oc=5",
       "source": "日本経済新聞",
       "pubDate": "2026-12-16",
       "category": "naphtha"
+    },
+    {
+      "title": "再生プラ循環､産廃事業者も履歴共有 NECがデータ基盤 - 日経GX",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13cE55eUxhamFPUXB1S0YwOWI0MnU3NzJzcS1wMC1aUTk3cVhiQjhObmtEaHBVUGxIS3Fscld0eTFhZXVyWmY1c1ZWWkMtcXlEX0NITURyVWdVLUhfTEhMYmZjWmdSWlhQWU4yWTBURGtvbXUxNUpj?oc=5",
+      "source": "日本経済新聞",
+      "pubDate": "2026-12-14",
+      "category": "aluminum"
     },
     {
       "title": "石化再編、ホルムズ危機の教訓 川上の設備集約・半導体材料強化の一体戦略を - 日経ビジネス電子版",
@@ -79,11 +86,11 @@
       "category": "naphtha"
     },
     {
-      "title": "９月フィルム出荷、ＯＰＰ・ＣＰＰともに減少 - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vTEJkMXd2VWJtVlE4MWRoTk5BcmlDSC1CZ2dlV05Vek0zZkJoN0U5X3h6dDRHTDBIdmFIN1FRMHloMjNDYTdTRWtCY2FoME44bC1n?oc=5",
-      "source": "化学工業日報 電子版",
+      "title": "アンモニア燃料100%でエチレン製造 三井化学、世界初",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qcHlSZ0JWYnZ5MjlYUjkwbVZCNF9JRjE1a0tBenM1Rmg5bW1xaGZnakNFWVUxSkJNUWRwQXN5cWlYZndfSVg0T1lrV1hOZU96YnozNnJJYWRMLWNtbjFRSmQ1LW82cG94NjNCZExRY0llMlRJWVFr?oc=5",
+      "source": "日本経済新聞",
       "pubDate": "2026-12-08",
-      "category": "ethylene"
+      "category": "naphtha"
     },
     {
       "title": "明治ミルクチョコレート、101年目の刷新 アルミ包装廃止で環境規制に先手",
@@ -261,13 +268,6 @@
       "category": "ethylene"
     },
     {
-      "title": "３Ｍ、衛星太陽電池向け高機能フィルムを年内投入 - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FZWhYbVVfbEphOExLLVIwYjBHbzF3b1BrRmRfZm9OSUo5WjQyc1lDOWNnb3dRMXdpUjJtXzRVcFhYS0NsVElqSEU0ejdvYUpYZ25Z?oc=5",
-      "source": "化学工業日報 電子版",
-      "pubDate": "2026-11-17",
-      "category": "packaging"
-    },
-    {
       "title": "衛星化学、江蘇でプロピレン増産 ４９６０億円投資 - 化学工業日報 電子版",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10NGg1NTdxb1RyMWJxaTZnVS1NRU1pNnYzQW13eXpqS29wb3dxTVBsRW1UMkZIUEdZc0JFRlQzSE5EbFZJcVRGcWtLb1V2bGJzUUVV?oc=5",
       "source": "化学工業日報 電子版",
@@ -275,11 +275,11 @@
       "category": "propylene"
     },
     {
-      "title": "カネカ、塩ビを２段階で値上げ - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfSTVPZktsVVhiOUhxdWU2dDJnRzZabWowdzZsV1dtVTFFTlgtRmktQm9fSTRKU1VsTmhCQld6NU1IZExwY0tKZXVZc0o3eklnRkZz?oc=5",
+      "title": "丸善石化、エチレン１基体制 １２月から京葉に集約 - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjOTVENkphUTlQa3VBV21MOWJJVFc0SjA1TEJ1ckRucU5NclNmcEhrbllMcWpURnNaRVZxbG9wNUtUYmJnRDA4ekQzbElyWVNOeHhz?oc=5",
       "source": "化学工業日報 電子版",
-      "pubDate": "2026-11-13",
-      "category": "naphtha"
+      "pubDate": "2026-11-10",
+      "category": "ethylene"
     }
   ]
 }
