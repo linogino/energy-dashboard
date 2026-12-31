@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
     {
       "title": "カーボンプラシング - 化学工業日報 電子版",
@@ -13,13 +13,6 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3aDczY3VGMjM3NTRjd0toYnFDMno3V01VSktZRVRXUFN3bS1yWFdZNTRwVE05UThQNkg3a2JxSkFnWHJOSnFFMWdYUVM5QTZiZGNDVHpJczl6dUlKMzk1UTB4bHRrMHdhQlZYcTRJQkotZnpD?oc=5",
       "source": "日経クロストレンド",
       "pubDate": "2026-12-27",
-      "category": "aluminum"
-    },
-    {
-      "title": "三協立山の27年5月期、最終黒字25億円に アルミ地金価格下振れで",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12Tl9CR29mQzZrMTBrZExza2FQeGM3TjFCeFJJdnkxSU0taVZLOW1OX01udWd5VXJ0bVBtb1R4aG9pbVg3N0swZUlveU81MVdxa2JWVHBJdlBnQjZCbG9SYV9zSTc3R0lIbDJ1YQ?oc=5",
-      "source": "日本経済新聞",
-      "pubDate": "2026-12-25",
       "category": "aluminum"
     },
     {
@@ -55,6 +48,13 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlVnRfaVNfMmh5T05KVGtSN2ZFXzNZXzdxSGZfNnE4bTBMRGlDZzBaUS1temdPcTJKRDRVYThObGNvNVFFMVNRX1B6ZUFPS2FRYVhv?oc=5",
       "source": "化学工業日報 電子版",
       "pubDate": "2026-12-21",
+      "category": "ethylene"
+    },
+    {
+      "title": "１～１０月のエチレン換算輸入量、２５年通年超え - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SMnFuM1d1MEpVNk1vQ1R0cVRNRFlZV19VdXdOZkxaeVI2VzNvQjN2Wk83QU5FS01JRHdtY0kycWhJZ0tLcDdlaGhHU01lUU51VGV3?oc=5",
+      "source": "化学工業日報 電子版",
+      "pubDate": "2026-12-20",
       "category": "ethylene"
     },
     {
@@ -205,6 +205,13 @@
       "category": "aluminum"
     },
     {
+      "title": "浅田化学、アルミナ品で化粧品・食品など新市場開拓 - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96V25wNzlFSWM0X2xBRG5WT0s5aWwtRHlQV1BLbmxxaGZWN0x0YURuVEtXU3pFSUstdmVPcFgwMno4b1dnUS13YnFtTXgyeUhvNzdZ?oc=5",
+      "source": "化学工業日報 電子版",
+      "pubDate": "2026-11-25",
+      "category": "aluminum"
+    },
+    {
       "title": "９月の化学品統計、エチレン生産１３・７％減 - 化学工業日報 電子版",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuZHVMbHRmNHNpYy1NLU5KRU1XclpaLVRaWVdPUGJCdl9ZLUYtUTlQOTcwbGIzWmtzckMwWkVNQmJPeTF5aHlCNTdNUDZpeVFQMnk0?oc=5",
       "source": "化学工業日報 電子版",
@@ -219,18 +226,18 @@
       "category": "naphtha"
     },
     {
+      "title": "セラニーズ、南京で液晶ポリマー新設備稼働 - 化学工業日報 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JVDV0ODVfWEF3UlM5ZHV0bDdJdHV4cHJfX0lZVEZrSng3Q1J0U2NxWFFDMmR3YW03bHZRVUhOYjBXbFVaSl9aVHRpa3BOdGpoN3Mw?oc=5",
+      "source": "化学工業日報 電子版",
+      "pubDate": "2026-11-20",
+      "category": "packaging"
+    },
+    {
       "title": "10月エチレン稼働71%、51カ月連続90%割れ 物価高で買い控え",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WcnRwWEFtbkU4Uks0MEJwbW5FU3pzcWIxWFVoeXBZMmNfNzJNNHpkc0ZoQWpvYmU1YmtHcmVfVEJxSVZmRGRwZGhNeUd6Zm00V2ppN1BNTXY?oc=5",
       "source": "日刊工業新聞",
       "pubDate": "2026-11-20",
       "category": "ethylene"
-    },
-    {
-      "title": "ポリスチレン、１０月内需９％減 - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3TjJfb29udDgtNFpqbUZtX1oxRDNFbExWSzlHeW5VcE12TmVjYV9saFR2N0pGcjR0eE5GWTByd0NRbGlJeUV5ZFJTaWUtVm9MN3o0?oc=5",
-      "source": "化学工業日報 電子版",
-      "pubDate": "2026-11-19",
-      "category": "naphtha"
     },
     {
       "title": "水際競争力維持へエチレンＳ＆Ｂを - 化学工業日報 電子版",
@@ -273,13 +280,6 @@
       "source": "化学工業日報 電子版",
       "pubDate": "2026-11-16",
       "category": "propylene"
-    },
-    {
-      "title": "丸善石化、エチレン１基体制 １２月から京葉に集約 - 化学工業日報 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjOTVENkphUTlQa3VBV21MOWJJVFc0SjA1TEJ1ckRucU5NclNmcEhrbllMcWpURnNaRVZxbG9wNUtUYmJnRDA4ekQzbElyWVNOeHhz?oc=5",
-      "source": "化学工業日報 電子版",
-      "pubDate": "2026-11-10",
-      "category": "ethylene"
     }
   ]
 }
